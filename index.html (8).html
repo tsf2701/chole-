@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday Moyna 🚀 (short)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#ff4d8d;--lav:#a78bfa;--cyan:#67e8f9;--text:#fff4fa;--dim:#c4b5d9;--p:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,sans-serif;color:var(--text);background:#05030f;overflow-x:hidden}
+#sky{position:fixed;inset:0;z-index:0;background:
+  radial-gradient(ellipse 70% 50% at calc(20% + var(--p)*60%) calc(30% + var(--p)*30%),rgba(255,77,141,.22),transparent 70%),
+  radial-gradient(ellipse 60% 50% at calc(85% - var(--p)*50%) calc(70% - var(--p)*30%),rgba(103,232,249,.13),transparent 70%),
+  radial-gradient(ellipse 80% 60% at 50% 110%,rgba(167,139,250,.25),transparent 70%),#05030f}
+canvas{position:fixed;inset:0;z-index:1;width:100%;height:100%}
+.vig{position:fixed;inset:0;z-index:5;pointer-events:none;background:radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.6))}
+.frame{position:fixed;inset:14px;z-index:6;pointer-events:none}
+.frame i{position:absolute;width:26px;height:26px;border:2px solid rgba(255,255,255,.5)}
+.frame i:nth-child(1){top:0;left:0;border-right:0;border-bottom:0}.frame i:nth-child(2){top:0;right:0;border-left:0;border-bottom:0}
+.frame i:nth-child(3){bottom:0;left:0;border-right:0;border-top:0}.frame i:nth-child(4){bottom:0;right:0;border-left:0;border-top:0}
+.hud{position:fixed;top:30px;left:34px;right:34px;z-index:7;display:flex;justify-content:space-between;font-size:11px;letter-spacing:.18em;color:rgba(255,255,255,.75);pointer-events:none;text-transform:uppercase}
+.rec{display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff3b5c;margin-right:8px;animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.2}}
+.bar{position:fixed;left:0;top:0;height:3px;z-index:8;background:linear-gradient(90deg,var(--lav),var(--pink));width:calc(var(--p)*100%);box-shadow:0 0 12px var(--pink)}
+main{position:relative;z-index:3}
+section{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:110px 22px;text-align:center;position:relative}
+.rv{opacity:0;transform:translateY(60px) scale(.96);filter:blur(10px);transition:all 1.3s cubic-bezier(.16,1,.3,1)}
+.rv.in{opacity:1;transform:none;filter:none}
+.tag{font-size:12px;letter-spacing:.35em;text-transform:uppercase;color:var(--cyan);margin-bottom:18px}
+h1{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(46px,12vw,120px);line-height:1;font-weight:700;background:linear-gradient(120deg,#fff,var(--pink) 60%,var(--lav));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 30px rgba(255,77,141,.35))}
+h2{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(32px,7vw,60px);margin-bottom:14px}
+p.sub{color:var(--dim);max-width:520px;line-height:1.8;margin-top:20px;font-weight:300}
+.hint{margin-top:44px;font-size:12px;letter-spacing:.25em;color:var(--dim);animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(10px)}}
+.planet{position:absolute;border-radius:50%;will-change:transform;pointer-events:none}
+.pl1{width:min(52vw,330px);aspect-ratio:1;right:-8%;top:12%;background:radial-gradient(circle at 30% 30%,#ffb3d1,#ff4d8d 45%,#4a1259 100%);box-shadow:0 0 90px rgba(255,77,141,.45),inset -30px -30px 60px rgba(0,0,0,.5)}
+.pl1:after{content:"";position:absolute;left:-30%;right:-30%;top:42%;height:16%;border:3px solid rgba(255,255,255,.35);border-radius:50%;transform:rotate(-18deg)}
+.pl2{width:min(34vw,200px);aspect-ratio:1;left:-6%;bottom:6%;background:radial-gradient(circle at 35% 30%,#d9fbff,#67e8f9 40%,#1e3a8a 100%);box-shadow:0 0 70px rgba(103,232,249,.35),inset -20px -20px 40px rgba(0,0,0,.5)}
+.pl3{width:min(40vw,240px);aspect-ratio:1;right:-10%;top:8%;background:radial-gradient(circle at 30% 30%,#e9d5ff,#a78bfa 45%,#2e1065 100%);box-shadow:0 0 80px rgba(167,139,250,.4),inset -25px -25px 50px rgba(0,0,0,.5)}
+.glass{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:22px}
+.cd{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:30px}
+.cd div{padding:22px 16px;min-width:84px}.cd b{display:block;font-size:clamp(30px,8vw,48px);font-variant-numeric:tabular-nums}
+.cd span{font-size:11px;letter-spacing:.2em;color:var(--dim);text-transform:uppercase}
+.tl{max-width:560px;width:100%;margin-top:30px;text-align:left;border-left:2px dashed rgba(255,255,255,.25);padding-left:26px;display:grid;gap:22px}
+.tl div{padding:20px;position:relative}
+.tl div:before{content:"";position:absolute;left:-35px;top:26px;width:14px;height:14px;border-radius:50%;background:var(--pink);box-shadow:0 0 16px var(--pink)}
+.tl small{color:var(--cyan);letter-spacing:.2em;font-size:11px}.tl h3{margin:6px 0;font-weight:600}.tl p{color:var(--dim);font-size:14px;line-height:1.7;font-weight:300}
+.orbs{display:flex;flex-wrap:wrap;gap:30px;justify-content:center;margin-top:34px}
+.orb{width:min(70vw,230px);aspect-ratio:1;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--text);background-size:cover;background-position:center;border:2px solid rgba(255,255,255,.25);animation:fl 6s ease-in-out infinite;transition:transform .5s}
+.orb:hover{transform:scale(1.08)}.orb:nth-child(2){animation-delay:-2s}.orb:nth-child(3){animation-delay:-4s}
+@keyframes fl{50%{translate:0 -16px}}
+.o1{background-image:radial-gradient(circle at 30% 30%,#ffb3d1,#ff4d8d 50%,#4a1259)}.o2{background-image:radial-gradient(circle at 30% 30%,#d9fbff,#67e8f9 50%,#1e3a8a)}.o3{background-image:radial-gradient(circle at 30% 30%,#e9d5ff,#a78bfa 50%,#2e1065)}
+.wishes{display:grid;gap:16px;max-width:520px;width:100%;margin-top:30px}
+.wishes div{padding:22px;line-height:1.7;font-weight:300}.wishes div:nth-child(odd){transform:rotate(-1.2deg)}.wishes div:nth-child(even){transform:rotate(1.2deg)}
+button{font:600 15px Poppins;color:#fff;border:0;border-radius:50px;padding:16px 34px;margin-top:30px;cursor:pointer;background:linear-gradient(120deg,var(--pink),var(--lav));box-shadow:0 0 40px rgba(255,77,141,.5);transition:transform .3s}
+button:hover{transform:scale(1.06)}
+#secret{max-width:540px;margin-top:30px;padding:30px;line-height:2;font-weight:300;display:none}
+#secret.show{display:block;animation:pop 1.2s cubic-bezier(.16,1,.3,1)}
+@keyframes pop{from{opacity:0;transform:scale(.8) translateY(40px);filter:blur(12px)}}
+#lb{position:fixed;inset:0;z-index:20;background:rgba(5,3,15,.88);display:none;align-items:center;justify-content:center;padding:24px;backdrop-filter:blur(8px)}
+#lb.on{display:flex}#lb div{width:min(88vw,460px);aspect-ratio:1;border-radius:28px;background-size:cover;background-position:center;display:flex;align-items:flex-end;padding:20px;border:1px solid rgba(255,255,255,.3);text-align:left;font-size:14px}
+footer{padding:60px 20px 90px;text-align:center;color:var(--dim);font-size:13px;position:relative;z-index:3;letter-spacing:.1em}
+</style>
+</head>
+<body>
+<div id="sky"></div><canvas id="c"></canvas><div class="vig"></div>
+<div class="frame"><i></i><i></i><i></i><i></i></div><div class="bar"></div>
+<div class="hud"><span><i class="rec"></i>REC · DRONE CAM</span><span>ALT <b id="alt">12000</b> m</span></div>
+
+<main>
+<section id="hero">
+  <div class="planet pl1" data-s=".35"></div><div class="planet pl2" data-s=".6"></div>
+  <p class="tag rv">mission 27 january · lift off</p>
+  <h1 class="rv" id="title">Happy Birthday</h1>
+  <h1 class="rv" id="name" style="margin-top:6px">Moyna</h1>
+  <p class="sub rv">Ekta chhoto drone tomar jonno space-e uritese. Scroll kore niche nam, shob taraar moddhe ekta surprise lukano ache ✨</p>
+  <div class="hint rv">SCROLL KORE URO ↓</div>
+</section>
+
+<section id="count">
+  <p class="tag rv">landing countdown</p>
+  <h2 class="rv">Tomar din ashte aar...</h2>
+  <div class="cd rv" id="cd"><div class="glass"><b id="d">0</b><span>din</span></div><div class="glass"><b id="h">0</b><span>ghonta</span></div><div class="glass"><b id="m">0</b><span>minute</span></div><div class="glass"><b id="s">0</b><span>second</span></div></div>
+  <p class="sub rv" id="cdmsg">Ami ekhon theke i excited, tumi hoyto ekhono ghumaccho 😴</p>
+</section>
+
+</main>
+<footer>made with 💗 in a galaxy far, far away</footer>
+
+<script>
+/* ===== CONFIG: ekhane edit koro ===== */
+const BDAY_MONTH=0, BDAY_DAY=27;          // 0 = January
+const PHOTOS=[                            // chobi: {src:"img/1.jpg", cap:"..."}  (khali thakle placeholder)
+ {src:"",cap:"Chobi 1 · jehetu tumi cute"},
+ {src:"",cap:"Chobi 2 · amader golpo"},
+ {src:"",cap:"Chobi 3 · shei hashi"}
+];
+/* ==================================== */
+const root=document.documentElement;
+/* starfield: scroll speed = warp */
+const cv=document.getElementById('c'),x=cv.getContext('2d');let W,H,stars=[];
+function size(){W=cv.width=innerWidth*devicePixelRatio;H=cv.height=innerHeight*devicePixelRatio}
+function mk(){return{x:(Math.random()-.5)*W*2,y:(Math.random()-.5)*H*2,z:Math.random()*W,c:Math.random()<.2?'255,77,141':Math.random()<.4?'167,139,250':'255,255,255'}}
+size();for(let i=0;i<420;i++)stars.push(mk());addEventListener('resize',size);
+let sy=scrollY,vel=0,smooth=0,drift=0;
+function draw(){
+  const maxS=document.body.scrollHeight-innerHeight||1;
+  const dy=scrollY-sy;sy=scrollY;vel+=(Math.abs(dy)-vel)*.08;
+  const speed=1.2+vel*1.6;drift+=.0008;
+  x.fillStyle='rgba(5,3,15,.35)';x.fillRect(0,0,W,H);
+  const cx=W/2+Math.sin(drift)*W*.05,cy=H/2;
+  for(const s of stars){
+    const pz=s.z;s.z-=speed*devicePixelRatio;
+    if(s.z<=1){Object.assign(s,mk());s.z=W;continue}
+    const k=W*.5/s.z,px=cx+s.x*k,py=cy+s.y*k,ok=W*.5/pz,ox=cx+s.x*ok,oy=cy+s.y*ok;
+    const a=Math.min(1,(1-s.z/W)*1.4),r=Math.max(.4,(1-s.z/W)*2.2)*devicePixelRatio;
+    x.strokeStyle=`rgba(${s.c},${a})`;x.lineWidth=r;x.beginPath();x.moveTo(ox,oy);x.lineTo(px,py);x.stroke();
+  }
+  /* scroll-linked UI */
+  const p=Math.min(1,scrollY/maxS);root.style.setProperty('--p',p.toFixed(4));
+  document.getElementById('alt').textContent=Math.round(12000*(1-p)).toLocaleString();
+  document.querySelectorAll('.planet').forEach(e=>e.style.transform=`translateY(${-scrollY*e.dataset.s*.35}px) rotate(${scrollY*.02}deg)`);
+  requestAnimationFrame(draw);
+}
+draw();
+/* reveal with stagger */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.style.transitionDelay=(e.target.dataset.d||0)+'s';e.target.classList.add('in')}}),{threshold:.2});
+document.querySelectorAll('.rv').forEach((e,i)=>{e.dataset.d=(i%4)*.12;io.observe(e)});
+setTimeout(()=>document.querySelectorAll('#hero .rv').forEach(e=>e.classList.add('in')),200);
+/* countdown */
+function tick(){
+  const n=new Date();let t=new Date(n.getFullYear(),BDAY_MONTH,BDAY_DAY);
+  const today=n.getMonth()===BDAY_MONTH&&n.getDate()===BDAY_DAY;
+  if(!today&&t<n)t=new Date(n.getFullYear()+1,BDAY_MONTH,BDAY_DAY);
+  let d=Math.max(0,t-n);
+  if(today){d=0;document.getElementById('cdmsg').textContent='AJ TOMAR DIN!!! Happy Birthday Moyna 🎉🎂'}
+  const v=[Math.floor(d/864e5),Math.floor(d/36e5)%24,Math.floor(d/6e4)%60,Math.floor(d/1e3)%60];
+  ['d','h','m','s'].forEach((k,i)=>document.getElementById(k).textContent=v[i]);
+}
+tick();setInterval(tick,1000);
+</script>
+</body>
+</html>
